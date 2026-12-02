@@ -57,6 +57,7 @@ print('Checking Android string resources...')
 resource_paths = [
     Path('app/src/main/res/values/strings.xml'),
     Path('app/src/main/res/values-es/strings.xml'),
+    Path('app/src/main/res/values-tr/strings.xml'),
     Path('app/src/main/res/values-zh-rCN/strings.xml'),
     Path('app/src/main/res/values-zh-rTW/strings.xml'),
 ]

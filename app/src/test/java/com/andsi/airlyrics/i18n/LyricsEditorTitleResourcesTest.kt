@@ -16,7 +16,7 @@ class LyricsEditorTitleResourcesTest {
     fun categoryPrecedesUnmodifiedSongNameInEveryBundledLocale() {
         val context = ApplicationProvider.getApplicationContext<Context>()
         val song = "A long song / 歌曲 %s"
-        for (tag in listOf("en", "es", "zh-CN", "zh-TW")) {
+        for (tag in listOf("en", "es", "tr", "zh-CN", "zh-TW")) {
             val configuration = Configuration(context.resources.configuration).apply {
                 setLocale(Locale.forLanguageTag(tag))
             }

@@ -158,6 +158,14 @@ class SimpleSettingsStoresTest : SettingsStoreTestBase() {
             LanguageSettingsStore.MODE_ZH_TW,
             LanguageSettingsStore.modeFromLanguageTags("zh-HK")
         )
+        assertEquals(
+            LanguageSettingsStore.MODE_TR,
+            LanguageSettingsStore.modeFromLanguageTags("tr-TR")
+        )
+        assertEquals(
+            R.string.ui_turkish,
+            LanguageSettingsStore.languageNameRes(Locale.forLanguageTag("tr-TR"))
+        )
     }
 
 }
